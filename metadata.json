@@ -1,0 +1,6 @@
+{
+  "name": "Areka",
+  "description": "Areka - Next-Generation AI Learning Platform for Students",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
