@@ -39,13 +39,8 @@ roborazzi = "1.59.0"
 firebaseBom = "34.15.0"
 secretsGradlePlugin = "2.0.1"
 googleServices = "4.5.0"
-geckoview = "152.0.20260621191700"
 
 [libraries]
-geckoviewarm64 = { group = "org.mozilla.geckoview", name = "geckoview-arm64-v8a", version.ref = "geckoview" }
-geckoviewarm = { group = "org.mozilla.geckoview", name = "geckoview-armeabi-v7a", version.ref = "geckoview" }
-geckoviewx8664 = { group = "org.mozilla.geckoview", name = "geckoview-x86_64", version.ref = "geckoview" }
-geckoviewx86 = { group = "org.mozilla.geckoview", name = "geckoview-x86", version = "144.0.20251027123126" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }

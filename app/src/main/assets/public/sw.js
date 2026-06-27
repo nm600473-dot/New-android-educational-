@@ -2,7 +2,10 @@ const CACHE_NAME = 'areka-cache-v1';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
-  '/manifest.json'
+  '/manifest.json',
+  '/icon.svg',
+  '/assets/index-D1wvgk2C.js',
+  '/assets/index-CPeGETxU.css'
 ];
 
 self.addEventListener('install', (event) => {

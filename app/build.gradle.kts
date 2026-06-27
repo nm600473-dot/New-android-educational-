@@ -41,8 +41,9 @@ android {
 
   buildTypes {
     release {
-      isCrunchPngs = false
-      isMinifyEnabled = false
+      isCrunchPngs = true
+      isMinifyEnabled = true
+      isShrinkResources = true
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
       signingConfig = signingConfigs.getByName("release")
     }
@@ -127,12 +128,5 @@ dependencies {
   debugImplementation(libs.androidx.compose.ui.tooling)
   "ksp"(libs.androidx.room.compiler)
   "ksp"(libs.moshi.kotlin.codegen)
-  implementation(libs.geckoviewarm64)
 }
 
-configurations.all {
-  resolutionStrategy.capabilitiesResolution.withCapability("org.mozilla.geckoview:geckoview") {
-    val target = candidates.firstOrNull { it.id.toString().contains("arm64-v8a") } ?: candidates.first()
-    select(target)
-  }
-}
