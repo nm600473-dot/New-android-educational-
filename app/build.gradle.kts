@@ -1,4 +1,7 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.net.URL
+import java.io.FileOutputStream
+
 
 plugins {
   alias(libs.plugins.android.application)
@@ -129,4 +132,27 @@ dependencies {
   "ksp"(libs.androidx.room.compiler)
   "ksp"(libs.moshi.kotlin.codegen)
 }
+
+tasks.register("downloadEconomicsPdf") {
+    doLast {
+        val url = URL("https://raw.githubusercontent.com/nm600473-dot/PDF-economics/main/assets/Ethiopian_Grade10_Economics_Textbook.pdf")
+        val outputFile = file("src/main/assets/public/Ethiopian_Grade10_Economics_Textbook.pdf")
+        if (!outputFile.exists()) {
+            outputFile.parentFile.mkdirs()
+            logger.lifecycle("Downloading PDF to ${outputFile.absolutePath}...")
+            val input = url.openStream()
+            val output = FileOutputStream(outputFile)
+            try {
+                input.transferTo(output)
+            } finally {
+                input.close()
+                output.close()
+            }
+            logger.lifecycle("Download complete!")
+        } else {
+            logger.lifecycle("PDF file already exists at ${outputFile.absolutePath}")
+        }
+    }
+}
+
 

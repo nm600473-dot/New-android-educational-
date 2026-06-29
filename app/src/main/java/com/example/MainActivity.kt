@@ -159,6 +159,8 @@ fun handleAssetIntercept(uri: Uri, context: Context): WebResourceResponse? {
         assetPath.endsWith(".svg") -> "image/svg+xml"
         assetPath.endsWith("manifest.json") -> "application/manifest+json"
         assetPath.endsWith(".json") -> "application/json"
+        assetPath.endsWith(".sql") -> "application/sql"
+        assetPath.endsWith(".pdf") -> "application/pdf"
         assetPath.endsWith(".png") -> "image/png"
         assetPath.endsWith(".jpg") || assetPath.endsWith(".jpeg") -> "image/jpeg"
         assetPath.endsWith(".gif") -> "image/gif"

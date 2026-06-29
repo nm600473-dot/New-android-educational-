@@ -5,7 +5,10 @@ const ASSETS_TO_CACHE = [
   '/manifest.json',
   '/icon.svg',
   '/assets/index-D1wvgk2C.js',
-  '/assets/index-CPeGETxU.css'
+  '/assets/index-CPeGETxU.css',
+  '/economics_curriculum.json',
+  '/supabase_schema.sql',
+  '/Ethiopian_Grade10_Economics_Textbook.pdf'
 ];
 
 self.addEventListener('install', (event) => {

@@ -1,0 +1,511 @@
+{
+  "subject": {
+    "id": "11111111-1111-4111-a111-111111111111",
+    "name": "Grade 10 Economics (Ethiopian Curriculum)",
+    "code": "ETH-G10-ECON",
+    "grade": 10,
+    "description": "A complete secondary school curriculum spanning consumer theory, supply/demand mechanics, manufacturing cost structures, banking institutions, and micro-startup feasibility."
+  },
+  "units": [
+    {
+      "id": "22222222-1111-4222-b111-222222222201",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 1,
+      "title": "Theory of Consumer Behaviour",
+      "summary": "An exploration of consumer optimization models under cardinal and ordinal approaches, detailing resource utility tradeoffs.",
+      "objectives": [
+        "Define subjective utility and contrast with utility usefulness.",
+        "Understand the mechanics and implications of the Law of Diminishing Marginal Utility (LDMU).",
+        "Calculate mathematical consumer optimization for single and multi-commodity constraints.",
+        "List fundamental axioms of the Ordinal utility framework."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222202",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 2,
+      "title": "Theories of Demand and Supply",
+      "summary": "Investigating standard market price mechanism dynamics, determinants of supply/demand schedules, excess states, and elastic responses.",
+      "objectives": [
+        "Interpret the inverse law of demand and direct law of supply.",
+        "Formulate and solve market equilibrium prices and clear quantities.",
+        "Derive and interpret point, arc, cross-price, and income elasticities of demand."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222203",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 3,
+      "title": "Theories of Production and Cost",
+      "summary": "Analyzing input-output transformations, production stage efficiencies, variable/fixed manufacturing expenditures, and scale economies.",
+      "objectives": [
+        "Contrast short-run fixed inputs against long-run variable capacities.",
+        "Locate the boundaries of production Stages I, II, and III.",
+        "Solve and plot average, total, fixed, and marginal cost behaviors.",
+        "Understand returns to scale variables."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222204",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 4,
+      "title": "Market Structures",
+      "summary": "Comparing highly competitive price-taker markets against imperfect price-maker structures including pure monopolies, differentiated competition, and mutual oligopolies.",
+      "objectives": [
+        "Compare perfect competition parameters with monopoly profiles.",
+        "Analyze average vs marginal revenue patterns for price setters.",
+        "Identify real oligopolies operating within Ethiopia's domestic markets."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222205",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 5,
+      "title": "Banking and Finance",
+      "summary": "Review of financial intermediation channels, historical bank transitions in Ethiopia, microcredit accessibility, and indigenous structures.",
+      "objectives": [
+        "Detail savings-investment facilitation by banking intermediaries.",
+        "Outline key milestones of banking from the 1905 Bank of Abyssinia.",
+        "Synthesize social safety properties of 'Iqqub' and 'Iddir' collectives."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222206",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 6,
+      "title": "Economic Growth",
+      "summary": "Tracing physical expansions of productive potential, growth versus development criteria, and recurrent macroeconomic business cycles.",
+      "objectives": [
+        "Measure economic growth rates using inflation-adjusted Real GDP.",
+        "Differentiate quantitative GDP expansion from qualitative structural development.",
+        "Categorize characteristic activities of peak, slump, and recovery phases."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222207",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 7,
+      "title": "The Ethiopian Economy",
+      "summary": "Investigating sector ratios (Agriculture, Industry, and Services), national growth agendas, and macroeconomic performance markers.",
+      "objectives": [
+        "Break down Ethiopian gross domestic product using aggregate expenditure identities.",
+        "Understand why smallholder cultivation is a main developmental focus.",
+        "Explain the Agricultural Development Led Industrialization (ADLI) policy roadmap."
+      ]
+    },
+    {
+      "id": "22222222-1111-4222-b111-222222222208",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "unit_number": 8,
+      "title": "Business Startups and Innovation",
+      "summary": "An introduction to early-stage business dynamics, creative destruction, organizational options, feasibility checks, and cost-benefit frameworks.",
+      "objectives": [
+        "Apply Schumpeter's theory of Creative Destruction to commercial settings.",
+        "Contrast sole proprietorship, partnership, and corporate liabilities.",
+        "Formulate standard SWOT grids and run a financial Cost-Benefit Analysis (CBA)."
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "33333333-1111-4333-c111-333333333301",
+      "unit_id": "22222222-1111-4222-b111-222222222201",
+      "chapter_number": 1,
+      "title": "Chapter 1: Theory of Consumer Behaviour Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Theory of Consumer Behaviour."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333302",
+      "unit_id": "22222222-1111-4222-b111-222222222202",
+      "chapter_number": 2,
+      "title": "Chapter 2: Theories of Demand and Supply Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Theories of Demand and Supply."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333303",
+      "unit_id": "22222222-1111-4222-b111-222222222203",
+      "chapter_number": 3,
+      "title": "Chapter 3: Theories of Production and Cost Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Theories of Production and Cost."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333304",
+      "unit_id": "22222222-1111-4222-b111-222222222204",
+      "chapter_number": 4,
+      "title": "Chapter 4: Market Structures Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Market Structures."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333305",
+      "unit_id": "22222222-1111-4222-b111-222222222205",
+      "chapter_number": 5,
+      "title": "Chapter 5: Banking and Finance Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Banking and Finance."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333306",
+      "unit_id": "22222222-1111-4222-b111-222222222206",
+      "chapter_number": 6,
+      "title": "Chapter 6: Economic Growth Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Economic Growth."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333307",
+      "unit_id": "22222222-1111-4222-b111-222222222207",
+      "chapter_number": 7,
+      "title": "Chapter 7: The Ethiopian Economy Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of The Ethiopian Economy."
+    },
+    {
+      "id": "33333333-1111-4333-c111-333333333308",
+      "unit_id": "22222222-1111-4222-b111-222222222208",
+      "chapter_number": 8,
+      "title": "Chapter 8: Business Startups and Innovation Deep Dive",
+      "summary": "A thorough relational curriculum segment detailing the theoretical and practical foundations of Business Startups and Innovation."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "44444444-1111-4444-d111-444444440101",
+      "chapter_id": "33333333-1111-4333-c111-333333333301",
+      "lesson_number": 1,
+      "title": "Core Concept of Consumer Utility",
+      "explanation": "Utility represents the subjective pleasure or fulfillment an individual receives from utilizing goods. This differs from objective usability. For example, a heavy winter coat provides immense utility during a freezing season, but zero utility in hot desert regions. Measurement of this utility falls into two major theoretical divisions: Cardinal (numerical measurement) and Ordinal (comparative preference rankings).",
+      "content_chunks": [
+        "Utility represents a consumer's subjective level of satisfaction, not objective usefulness.",
+        "Cardinal theory assumes satisfaction can be expressed quantitatively in units called utils.",
+        "Ordinal theory asserts that utility is unquantifiable, requiring consumers to prioritize products through rankings."
+      ],
+      "learning_objectives": [
+        "Contrast subjective utility with objective usability",
+        "Identify differences between Cardinal and Ordinal schools of thought"
+      ]
+    },
+    {
+      "id": "44444444-1111-4444-d111-444444440102",
+      "chapter_id": "33333333-1111-4333-c111-333333333301",
+      "lesson_number": 2,
+      "title": "Law of Diminishing Marginal Utility (LDMU)",
+      "explanation": "As an individual increases consumption of a specific product over a short window, the cumulative satisfaction (Total Utility) climbs, but the marginal satisfaction (Marginal Utility) provided by each extra unit drops. This is the Law of Diminishing Marginal Utility. Mathematically, Marginal Utility (MU) is the change in Total Utility (TU) divided by the change in Quantity consumed (Q).",
+      "content_chunks": [
+        "Total Utility (TU) increases initially, reaches a peak (saturation point), and then starts to decline.",
+        "Marginal Utility (MU) is the derivative of Total Utility, measuring the change in satisfaction from one additional unit.",
+        "At the saturation point, MU becomes exactly zero. Further consumption leads to negative marginal utility (disutility)."
+      ],
+      "learning_objectives": [
+        "State the LDMU",
+        "Calculate Marginal Utility using tabular differences",
+        "Identify the saturation point relationship"
+      ]
+    },
+    {
+      "id": "44444444-1111-4444-d111-444444440201",
+      "chapter_id": "33333333-1111-4333-c111-333333333302",
+      "lesson_number": 1,
+      "title": "The Law of Demand and Market Forces",
+      "explanation": "Demand is the dual combination of consumer willingness and purchasing power at a specific price point. The Law of Demand establishes a negative, or inverse, relationship between price and quantity demanded, holding all other variables constant. This inverse slope is primarily driven by income and substitution effects.",
+      "content_chunks": [
+        "Demand requires both desire and financial capacity; want alone does not constitute economic demand.",
+        "The Law of Demand states that price and quantity demanded are inversely related (ceteris paribus).",
+        "Non-price determinants (income, prices of related goods, taste) shift the entire demand curve."
+      ],
+      "learning_objectives": [
+        "Explain why desire alone is not demand",
+        "Distinguish shifts along a curve from total curve shifts"
+      ]
+    },
+    {
+      "id": "44444444-1111-4444-d111-444444440301",
+      "chapter_id": "33333333-1111-4333-c111-333333333303",
+      "lesson_number": 1,
+      "title": "Short-Run and Long-Run Production Functions",
+      "explanation": "Firms transform inputs (labor, equipment, land) into final output. The short-run is defined as a time window where at least one factor of production is fixed (typically Capital, like factory size), while labor remains variable. In the long-run, all production constraints become fully adjustable.",
+      "content_chunks": [
+        "Short-run utilizes both fixed inputs (Capital, K) and variable inputs (Labor, L).",
+        "Long-run has zero fixed inputs; the firm can scale all factors of production.",
+        "Average Product of Labor (APL) is Total Product divided by units of labor. Marginal Product of Labor (MPL) measures the output increase from one additional worker."
+      ],
+      "learning_objectives": [
+        "Define short-run fixed boundaries",
+        "Formulate and solve APL and MPL equations"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "55555555-1111-4555-e111-555555550101",
+      "lesson_id": "44444444-1111-4444-d111-444444440101",
+      "title": "Cardinal vs. Ordinal Utility Measurement",
+      "key_concepts": [
+        "Subjective utility value",
+        "Utils units of measure",
+        "Comparative utility rankings",
+        "Axioms of utility"
+      ],
+      "definitions": [
+        {
+          "term": "Utility",
+          "definition": "The capacity of a commodity or service to satisfy human wants."
+        },
+        {
+          "term": "Utils",
+          "definition": "A hypothetical unit of measurement used by cardinal economists to quantify satisfaction."
+        },
+        {
+          "term": "Ordinal Utility",
+          "definition": "The school of thought stating that satisfaction can only be ranked in order of preference, not measured."
+        }
+      ],
+      "examples": [
+        "A hungry student rates their first injera meal at 50 utils (Cardinal), whereas they simply state they prefer injera over bread (Ordinal)."
+      ]
+    },
+    {
+      "id": "55555555-1111-4555-e111-555555550102",
+      "lesson_id": "44444444-1111-4444-d111-444444440102",
+      "title": "Marginal Utility & Mathematical Saturation",
+      "key_concepts": [
+        "Total Utility curve progression",
+        "Diminishing returns of satisfaction",
+        "Calculating MU = dTU / dQ"
+      ],
+      "definitions": [
+        {
+          "term": "Total Utility (TU)",
+          "definition": "The aggregate sum of satisfaction derived from consuming a specific quantity of a commodity."
+        },
+        {
+          "term": "Marginal Utility (MU)",
+          "definition": "The additional satisfaction gained from consuming one more unit of a good."
+        },
+        {
+          "term": "Saturation Point",
+          "definition": "The consumption level where Total Utility is maximized and Marginal Utility is exactly zero."
+        }
+      ],
+      "examples": [
+        "Drinking cups of water in a hot environment: Cup 1 gives 15 utils of joy. Cup 2 gives 10 utils. Cup 3 gives 2 utils. Cup 4 gives 0 utils (saturation). Cup 5 causes physical bloating (-5 utils, or disutility)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "66666666-1111-4666-f111-666666660101",
+      "topic_id": "55555555-1111-4555-e111-555555550101",
+      "question_text": "Which of the following statements correctly differentiates between 'utility' and 'usefulness'?",
+      "question_type": "MCQ",
+      "options": [
+        "Utility is objective, while usefulness is completely subjective.",
+        "Utility represents a product's capacity to satisfy a want, whereas usefulness is an objective evaluation of beneficial function.",
+        "They are absolute synonyms in modern microeconomics.",
+        "Useful products always generate positive utility for every single consumer."
+      ],
+      "correct_answer": "Utility represents a product's capacity to satisfy a want, whereas usefulness is an objective evaluation of beneficial function.",
+      "explanation": "In economics, utility is subjective and varies by individual. A product can have high utility for one person (like a cigarette to a smoker) even if it lacks objective health usefulness.",
+      "difficulty": "Intermediate",
+      "prerequisites": [
+        "Concept of Utility"
+      ],
+      "tags": [
+        "Consumer Behavior",
+        "Microeconomics"
+      ],
+      "hint": "Think about subjective desire vs objective benefit.",
+      "common_mistake": "Many students assume that if a product is harmful (like tobacco or medicine with side effects), it cannot possess economic utility."
+    },
+    {
+      "id": "66666666-1111-4666-f111-666666660102",
+      "topic_id": "55555555-1111-4555-e111-555555550101",
+      "question_text": "According to the Ordinal Utility theory, satisfaction can be measured directly in quantitative units called utils.",
+      "question_type": "TF",
+      "correct_answer": "False",
+      "explanation": "False. Cardinal utility theory assumes utility is measurable in utils. Ordinal theory rejects quantitative measurement and relies instead on ranking consumer preferences.",
+      "difficulty": "Beginner",
+      "prerequisites": [
+        "Cardinal vs Ordinal Theories"
+      ],
+      "tags": [
+        "Consumer Behavior",
+        "Terminology"
+      ],
+      "hint": "Recall the Latin root 'ordinal' (to order/rank) vs 'cardinal' (counting numbers)."
+    },
+    {
+      "id": "66666666-1111-4666-f111-666666660103",
+      "topic_id": "55555555-1111-4555-e111-555555550102",
+      "question_text": "A consumer eats 3 bananas, obtaining total utility values of 12 utils, 22 utils, and 29 utils respectively. Calculate the Marginal Utility (MU) of the third banana.",
+      "question_type": "FIB",
+      "correct_answer": "7",
+      "explanation": "MU = TU3 - TU2 = 29 utils - 22 utils = 7 utils.",
+      "difficulty": "Intermediate",
+      "prerequisites": [
+        "Total vs Marginal Utility calculations"
+      ],
+      "tags": [
+        "Calculations",
+        "Marginal Analysis"
+      ],
+      "hint": "Subtract the total utility of 2 bananas from the total utility of 3 bananas.",
+      "common_mistake": "Dividing the total utility (29) by 3 instead of taking the marginal difference."
+    },
+    {
+      "id": "66666666-1111-4666-f111-666666660104",
+      "topic_id": "55555555-1111-4555-e111-555555550102",
+      "question_text": "Explain the behavioral relationship between Marginal Utility (MU) and Total Utility (TU) as consumption increases, specifically identifying what happens at the saturation point.",
+      "question_type": "SA",
+      "correct_answer": "As consumption of a good increases, Total Utility (TU) rises but at a decreasing rate, because Marginal Utility (MU) is positive but continually falling (reflecting the LDMU). When the consumer reaches the saturation point, the Total Utility is at its absolute maximum, and the Marginal Utility of that final unit is exactly equal to zero. If consumption continues past this saturation point, MU becomes negative, causing TU to decrease.",
+      "explanation": "This explains the mathematical derivative relationship between total and marginal curves. Maximum total utility occurs precisely when the marginal utility curve crosses the horizontal quantity axis (MU = 0).",
+      "difficulty": "Intermediate",
+      "prerequisites": [
+        "LDMU Curve Analysis"
+      ],
+      "tags": [
+        "Graph Analysis",
+        "Subjective Theory"
+      ]
+    },
+    {
+      "id": "66666666-1111-4666-f111-666666660105",
+      "topic_id": "55555555-1111-4555-e111-555555550102",
+      "question_text": "A consumer allocates a monthly budget of 120 Birr between goods X and Y. Good X costs 10 Birr per unit, while Good Y costs 20 Birr. If the consumer's current marginal utility from X is 50 utils and from Y is 80 utils, determine if they are in equilibrium. If not, explain how they should reallocate their expenditures.",
+      "question_type": "CHALLENGE",
+      "correct_answer": "The consumer is not in equilibrium. For equilibrium, the marginal utility per Birr spent must be equal for both goods: MU_X / P_X = MU_Y / P_Y. Checking current values: MU_X / P_X = 50 / 10 = 5 utils per Birr. MU_Y / P_Y = 80 / 20 = 4 utils per Birr. Since MU_X/P_X (5) is greater than MU_Y/P_Y (4), the consumer gets more satisfaction per Birr from X. To maximize utility, the consumer should spend more of their budget on X and less on Y.",
+      "explanation": "By purchasing more X and less Y, the consumer decreases the marginal utility of X (due to LDMU) and increases the marginal utility of Y, moving toward a state where the ratios are equal.",
+      "difficulty": "Advanced",
+      "prerequisites": [
+        "Consumer Equilibrium Formula",
+        "Law of Diminishing Marginal Utility"
+      ],
+      "tags": [
+        "Equilibrium",
+        "Budget Allocation",
+        "Advanced Math"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "77777777-1111-4777-g111-777777770101",
+      "topic_id": "55555555-1111-4555-e111-555555550101",
+      "front": "What is the primary difference between Cardinal and Ordinal Utility?",
+      "back": "Cardinal Utility assumes satisfaction can be measured in exact numbers ('utils'), whereas Ordinal Utility states satisfaction cannot be numbered and can only be ranked (e.g. 1st, 2nd, 3rd choice).",
+      "hint": "Think numbers vs ranks.",
+      "memory_trick": "Cardinals use counting numbers (C-ardinal -> C-ounting), while Ordinals put things in order (O-rdinal -> O-rder)."
+    },
+    {
+      "id": "77777777-1111-4777-g111-777777770102",
+      "topic_id": "55555555-1111-4555-e111-555555550102",
+      "front": "What is the status of Marginal Utility (MU) at the consumer's Saturation Point?",
+      "back": "At the Saturation Point, Marginal Utility (MU) is exactly zero, and Total Utility (TU) is maximized.",
+      "hint": "If you cannot enjoy another bite, what does that bite add?",
+      "memory_trick": "Zero extra pleasure means you are completely full (saturated)!"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "88888888-1111-4888-h111-888888880101",
+      "unit_id": "22222222-1111-4222-b111-222222222201",
+      "title": "Unit 1 Master Assessment",
+      "question_ids": [
+        "66666666-1111-4666-f111-666666660101",
+        "66666666-1111-4666-f111-666666660102",
+        "66666666-1111-4666-f111-666666660103",
+        "66666666-1111-4666-f111-666666660104",
+        "66666666-1111-4666-f111-666666660105"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "99999999-1111-4999-i111-999999990101",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "term": "Utility",
+      "definition": "The power of a good or service to satisfy human wants; subjective and individual.",
+      "context": "Unit 1: Theory of Consumer Behaviour"
+    },
+    {
+      "id": "99999999-1111-4999-i111-999999990102",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "term": "Ceteris Paribus",
+      "definition": "A Latin phrase meaning 'all other things remaining constant', used to isolate economic relationships.",
+      "context": "Unit 2: Theories of Demand and Supply"
+    },
+    {
+      "id": "99999999-1111-4999-i111-999999990103",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "term": "Creative Destruction",
+      "definition": "Schumpeter's concept describing how industrial mutations continuously revolutionize economic structures, destroying old models while creating innovative ones.",
+      "context": "Unit 8: Business Startups and Innovation"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "aaaaaaaa-1111-4aaa-j111-aaaaaaaaaa01",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "name": "Marginal Utility (MU)",
+      "formula_text": "MU = dTU / dQ",
+      "description": "Measures the additional satisfaction gained from consuming an extra unit of a good.",
+      "variables": [
+        {
+          "name": "dTU",
+          "meaning": "Change in Total Utility"
+        },
+        {
+          "name": "dQ",
+          "meaning": "Change in Quantity consumed"
+        }
+      ]
+    },
+    {
+      "id": "aaaaaaaa-1111-4aaa-j111-aaaaaaaaaa02",
+      "subject_id": "11111111-1111-4111-a111-111111111111",
+      "name": "Consumer Equilibrium (Multi-Good Model)",
+      "formula_text": "MU_x / P_x = MU_y / P_y = ... = MU_n / P_n = MU_m",
+      "description": "Determines the optimal consumption bundle where marginal utility per dollar spent is equalized across all commodities.",
+      "variables": [
+        {
+          "name": "MU_n",
+          "meaning": "Marginal Utility of Good n"
+        },
+        {
+          "name": "P_n",
+          "meaning": "Price of Good n"
+        },
+        {
+          "name": "MU_m",
+          "meaning": "Marginal Utility of Money"
+        }
+      ]
+    }
+  ],
+  "search_index": [
+    {
+      "id": "bbbbbbbb-1111-4bbb-k111-bbbbbbbbbb01",
+      "table_name": "lessons",
+      "record_id": "44444444-1111-4444-d111-444444440101",
+      "title": "Consumer Utility Concepts",
+      "content_snippet": "Utility represents subjective fulfillment received from utilizing goods, differing from objective usability.",
+      "keywords": [
+        "utility",
+        "subjective",
+        "cardinal",
+        "ordinal",
+        "utils"
+      ]
+    },
+    {
+      "id": "bbbbbbbb-1111-4bbb-k111-bbbbbbbbbb02",
+      "table_name": "formulas",
+      "record_id": "aaaaaaaa-1111-4aaa-j111-aaaaaaaaaa02",
+      "title": "Consumer Equilibrium Equation",
+      "content_snippet": "Optimal consumption bundle where MU_X/P_X = MU_Y/P_Y = Marginal Utility of Money.",
+      "keywords": [
+        "equilibrium",
+        "satisfaction",
+        "maximize",
+        "budget",
+        "income"
+      ]
+    }
+  ]
+}
